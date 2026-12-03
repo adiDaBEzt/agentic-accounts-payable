@@ -20,7 +20,7 @@ agents serve the AP team and suppliers from the same live ERP data.
 | Delivery challan / GRN | Books the goods receipt when quantities fit, and flags any bill held for a GRN shortage on that PO |
 | Anything else | Marked unsupported and left for a person; nothing changes in the ERP |
 
-**Step-by-step guide:** [Build an agentic accounts-payable system with watsonx Orchestrate and Odoo](https://claude.ai/artifact/LeZnzxhrq9psD5PNUU1rLC) ([Markdown version](docs/tutorial/README.md))
+**Step-by-step guide:** [Build an agentic accounts-payable system with watsonx Orchestrate and Odoo](\) ([Markdown version](docs/tutorial/README.md))
 
 ## See it in action
 
